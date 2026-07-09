@@ -1,0 +1,462 @@
+/* Google Font */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#74b9ff,#dfe6e9,#81ecec);
+
+    padding:30px;
+
+}
+
+/* Container */
+
+.container{
+
+    width:100%;
+    max-width:950px;
+
+    background:rgba(255,255,255,0.25);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+}
+
+/* Header */
+
+header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+header h1{
+
+    color:#2d3436;
+
+    font-size:32px;
+
+}
+
+#themeBtn{
+
+    border:none;
+
+    background:white;
+
+    width:50px;
+    height:50px;
+
+    border-radius:50%;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#themeBtn:hover{
+
+    transform:rotate(20deg);
+
+}
+
+/* Task Box */
+
+.taskBox{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr 1fr auto;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+.taskBox input,
+.taskBox select{
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+#addBtn{
+
+    background:#0984e3;
+
+    color:white;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    padding:14px;
+
+    transition:.3s;
+
+}
+
+#addBtn:hover{
+
+    background:#0652DD;
+
+}
+
+/* Search */
+
+.searchBox{
+
+    margin-bottom:20px;
+
+}
+
+.searchBox input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+}
+
+/* Filters */
+
+.filters{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+}
+
+.filter{
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    background:white;
+
+    transition:.3s;
+
+}
+
+.filter:hover{
+
+    background:#0984e3;
+
+    color:white;
+
+}
+
+.active{
+
+    background:#0984e3;
+
+    color:white;
+
+}
+
+/* Statistics */
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.card{
+
+    background:white;
+
+    padding:25px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.card h2{
+
+    font-size:35px;
+
+    color:#0984e3;
+
+}
+
+.card p{
+
+    margin-top:8px;
+
+    color:#636e72;
+
+}
+
+/* Task List */
+
+#taskList{
+
+    list-style:none;
+
+}
+
+.task{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    margin-bottom:18px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    transition:.3s;
+
+}
+
+.task:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.taskInfo{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.taskName{
+
+    font-size:18px;
+
+    font-weight:600;
+
+}
+
+.completed .taskName{
+
+    text-decoration:line-through;
+
+    color:gray;
+
+}
+
+/* Priority */
+
+.high{
+
+    color:red;
+
+    font-weight:600;
+
+}
+
+.medium{
+
+    color:orange;
+
+    font-weight:600;
+
+}
+
+.low{
+
+    color:green;
+
+    font-weight:600;
+
+}
+
+/* Buttons */
+
+.actions{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.actions button{
+
+    border:none;
+
+    padding:10px 14px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:white;
+
+}
+
+.completeBtn{
+
+    background:#00b894;
+
+}
+
+.editBtn{
+
+    background:#fdcb6e;
+
+    color:black !important;
+
+}
+
+.deleteBtn{
+
+    background:#d63031;
+
+}
+
+/* Dark Mode */
+
+.dark{
+
+    background:#1e272e;
+
+}
+
+.dark .container{
+
+    background:#2f3640;
+
+}
+
+.dark h1{
+
+    color:white;
+
+}
+
+.dark .card{
+
+    background:#353b48;
+
+    color:white;
+
+}
+
+.dark input,
+.dark select{
+
+    background:#57606f;
+
+    color:white;
+
+}
+
+.dark .task{
+
+    background:#353b48;
+
+    color:white;
+
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.taskBox{
+
+grid-template-columns:1fr;
+
+}
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+.task{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+gap:15px;
+
+}
+
+.actions{
+
+width:100%;
+
+justify-content:space-between;
+
+}
+
+}
